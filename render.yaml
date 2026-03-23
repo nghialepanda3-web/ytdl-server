@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: ytdl-server
+    runtime: docker
+    plan: free
+    healthCheckPath: /ping
+    envVars:
+      - key: PORT
+        value: 10000
